@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chrome · Стася готовит",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "toolArgs": [
+        "--web-port=7346",
+        "--web-browser-flag=--user-data-dir=.dart_tool/chrome-profile",
+        "--no-web-resources-cdn"
+      ]
+    },
+    {
+      "name": "iOS Simulator · выберите запущенный iPhone",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Android Emulator · выберите запущенный AVD",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart"
+    }
+  ]
+}

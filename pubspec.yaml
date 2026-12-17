@@ -1,0 +1,37 @@
+name: what_to_eat
+description: Локальное меню и список покупок.
+publish_to: 'none'
+version: 0.1.0+24
+environment:
+  sdk: ^3.8.0
+dependencies:
+  crypto: ^3.0.7
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  file_picker: ^10.3.10
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/recipes.json
+    - assets/photos/home/stasya-cooking.png
+    - assets/photos/home/stasya-flour-paper.png
+    - assets/fonts/Roboto_LICENSE.txt
+  fonts:
+    - family: KitchenRoboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Roboto-Black.ttf
+          weight: 900
